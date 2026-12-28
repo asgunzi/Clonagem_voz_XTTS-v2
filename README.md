@@ -1,26 +1,38 @@
-# Clonagem_voz_XTTS-v2
 
-Projetinho de clonagem de voz utilizando XTTS-v2
+---
+title: "Clonagem de voz"
+---
 
-Código em anexo.
+## Projetinho de clonagem de voz utilizando XTTS-v2
+
+Código em [GitHub](https://github.com/asgunzi/Clonagem_voz_XTTS-v2).
 
 Primeiro, devemos enviar uma amostra. A minha foi esta.
 
-<audio controls src="amostra_voz.wav">
-  Seu navegador não suporta áudio.
+<audio controls>
+  <source src="https://raw.githubusercontent.com/asgunzi/Clonagem_voz_XTTS-v2/refs/heads/main/amostra_voz.wav" type="audio/wav">
+  Seu navegador não suporta áudio HTML5.
 </audio>
 
-A seguir, utilizei o modelo para gerar algumas frases com a minha voz (ficou mais ou menos)
-<audio controls src="resultado1.wav">
-  Seu navegador não suporta áudio.
+A seguir, utilizei o modelo para gerar algumas frases com a minha voz (ficou mais ou menos).
+
+<audio controls>
+  <source src="https://raw.githubusercontent.com/asgunzi/Clonagem_voz_XTTS-v2/refs/heads/main/resultado1.wav" type="audio/wav">
+  Seu navegador não suporta áudio HTML5.
 </audio>
 
-<audio controls src="marinha.wav">
-  Seu navegador não suporta áudio.
+Citando uma frase de Steve Jobs:
+
+<audio controls>
+  <source src="https://raw.githubusercontent.com/asgunzi/Clonagem_voz_XTTS-v2/refs/heads/main/marinha.wav" type="audio/wav">
+  Seu navegador não suporta áudio HTML5.
 </audio>
 
 Também testei em inglês:
 
-<audio controls src="yesterday.wav">
-  Seu navegador não suporta áudio.
+<audio controls>
+  <source src="https://raw.githubusercontent.com/asgunzi/Clonagem_voz_XTTS-v2/refs/heads/main/yesterday.wav" type="audio/wav">
+  Seu navegador não suporta áudio HTML5.
 </audio>
+
+
